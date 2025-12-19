@@ -1,0 +1,29 @@
+/* Write your code here. */
+.navbar {
+  height: 10vh;
+  width: 100%;
+  background-color: #b6b5f3;
+  padding: 10px;
+  position: fixed;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+}
+.sub-nav-container {
+  display: flex;
+}
+.emoji-logo {
+  height: 30px;
+  width: 30px;
+}
+.nav-headings {
+  font-size: 13px;
+  font-family: roboto;
+  color: #ffffff;
+  margin-left: 2px;
+}
+.score {
+  font-size: 16px;
+  font-family: roboto;
+  color: #ffffff;
+}
